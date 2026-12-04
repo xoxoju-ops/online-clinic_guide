@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://xoxoju-ops.github.io/online-clinic-guide/sitemap.xml
+Sitemap: https://xoxoju-ops.github.io/online-clinic_guide/sitemap.xml
